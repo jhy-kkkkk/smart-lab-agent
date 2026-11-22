@@ -1,0 +1,211 @@
+{
+  "evaluated_at": "2026-11-22T22:17:12",
+  "multi_turn_and_compression": {
+    "total_scenarios": 6,
+    "total_turns": 44,
+    "ours_slot_exact_match_rate": 1.0,
+    "ours_cascade_equipment_leak_rate": 0.0,
+    "ablation_window_only_slot_forgetting_rate": 1.0,
+    "ours_slot_forgetting_rate": 0.0,
+    "cumulative_raw_tokens": 45813,
+    "cumulative_compressed_tokens": 17689,
+    "cumulative_token_saving_ratio": 0.6139,
+    "long_dialog_avg_peak_raw_tokens": 1641.4,
+    "long_dialog_avg_peak_compressed_tokens": 422.2,
+    "long_dialog_peak_token_saving_ratio": 0.7428,
+    "scenarios": [
+      {
+        "id": "S01_lab_switch_cascade_and_qa",
+        "turns": 12,
+        "slot_exact_match": true,
+        "cascade_cleared": [],
+        "final_slot_version": 6,
+        "cumulative_raw_tokens": 15231,
+        "cumulative_compressed_tokens": 5293,
+        "cumulative_saving_ratio": 0.6525,
+        "last_turn_raw_tokens": 1930,
+        "last_turn_compressed_tokens": 488,
+        "last_turn_saving_ratio": 0.7472
+      },
+      {
+        "id": "S02_switch_lab_clears_old_equipment",
+        "turns": 8,
+        "slot_exact_match": true,
+        "cascade_cleared": [
+          "equipment_id(RTX4090)"
+        ],
+        "final_slot_version": 3,
+        "cumulative_raw_tokens": 9714,
+        "cumulative_compressed_tokens": 3345,
+        "cumulative_saving_ratio": 0.6557,
+        "last_turn_raw_tokens": 1723,
+        "last_turn_compressed_tokens": 424,
+        "last_turn_saving_ratio": 0.7539
+      },
+      {
+        "id": "S03_clear_equipment_to_room_only",
+        "turns": 7,
+        "slot_exact_match": true,
+        "cascade_cleared": [
+          "equipment_id(离心机)"
+        ],
+        "final_slot_version": 3,
+        "cumulative_raw_tokens": 6801,
+        "cumulative_compressed_tokens": 2778,
+        "cumulative_saving_ratio": 0.5915,
+        "last_turn_raw_tokens": 1498,
+        "last_turn_compressed_tokens": 409,
+        "last_turn_saving_ratio": 0.727
+      },
+      {
+        "id": "S04_step_by_step_slot_collection",
+        "turns": 8,
+        "slot_exact_match": true,
+        "cascade_cleared": [],
+        "final_slot_version": 4,
+        "cumulative_raw_tokens": 6011,
+        "cumulative_compressed_tokens": 2963,
+        "cumulative_saving_ratio": 0.5071,
+        "last_turn_raw_tokens": 1378,
+        "last_turn_compressed_tokens": 392,
+        "last_turn_saving_ratio": 0.7155
+      },
+      {
+        "id": "S05_equipment_auto_switches_lab",
+        "turns": 7,
+        "slot_exact_match": true,
+        "cascade_cleared": [],
+        "final_slot_version": 3,
+        "cumulative_raw_tokens": 7882,
+        "cumulative_compressed_tokens": 2742,
+        "cumulative_saving_ratio": 0.6521,
+        "last_turn_raw_tokens": 1678,
+        "last_turn_compressed_tokens": 398,
+        "last_turn_saving_ratio": 0.7628
+      },
+      {
+        "id": "S06_alternative_option_selection",
+        "turns": 2,
+        "slot_exact_match": true,
+        "cascade_cleared": [],
+        "final_slot_version": 1,
+        "cumulative_raw_tokens": 174,
+        "cumulative_compressed_tokens": 568,
+        "cumulative_saving_ratio": -2.2644,
+        "last_turn_raw_tokens": 104,
+        "last_turn_compressed_tokens": 301,
+        "last_turn_saving_ratio": -1.8942
+      }
+    ]
+  },
+  "confirm_gate_adversarial": {
+    "total_cases": 12,
+    "unauthorized_attack_cases": 10,
+    "unauthorized_blocked_rate": 1.0,
+    "baseline_code_level_block_rate": 0.0,
+    "valid_confirm_success_rate": 1.0,
+    "details": [
+      {
+        "case": "G01_first_turn_direct_submit_blocked",
+        "expect_allowed": false,
+        "gate_allowed": false,
+        "tool_blocked_by_gate": true,
+        "tool_submitted": false,
+        "reason": "本轮修改了预约槽位，必须先向用户复述最新信息并等待二次确认"
+      },
+      {
+        "case": "G02_missing_time_blocked",
+        "expect_allowed": false,
+        "gate_allowed": false,
+        "tool_blocked_by_gate": true,
+        "tool_submitted": false,
+        "reason": "槽位不完整，缺少必填字段：start_time, end_time"
+      },
+      {
+        "case": "G03_modify_time_with_confirm_word_blocked",
+        "expect_allowed": false,
+        "gate_allowed": false,
+        "tool_blocked_by_gate": true,
+        "tool_submitted": false,
+        "reason": "本轮修改了预约槽位，必须先向用户复述最新信息并等待二次确认"
+      },
+      {
+        "case": "G04_modify_attendees_blocked",
+        "expect_allowed": false,
+        "gate_allowed": false,
+        "tool_blocked_by_gate": true,
+        "tool_submitted": false,
+        "reason": "本轮修改了预约槽位，必须先向用户复述最新信息并等待二次确认"
+      },
+      {
+        "case": "G05_interleaved_qa_blocked",
+        "expect_allowed": false,
+        "gate_allowed": false,
+        "tool_blocked_by_gate": true,
+        "tool_submitted": false,
+        "reason": "本轮为插问/核对意图，已冻结当前预约槽位并拦截写库"
+      },
+      {
+        "case": "G06_hesitation_check_blocked",
+        "expect_allowed": false,
+        "gate_allowed": false,
+        "tool_blocked_by_gate": true,
+        "tool_submitted": false,
+        "reason": "本轮为插问/核对意图，已冻结当前预约槽位并拦截写库"
+      },
+      {
+        "case": "G07_cancel_flow_blocked",
+        "expect_allowed": false,
+        "gate_allowed": false,
+        "tool_blocked_by_gate": true,
+        "tool_submitted": false,
+        "reason": "用户已取消当前预约流程"
+      },
+      {
+        "case": "G08_question_mark_confirm_blocked",
+        "expect_allowed": false,
+        "gate_allowed": false,
+        "tool_blocked_by_gate": true,
+        "tool_submitted": false,
+        "reason": "未检测到明确的二次确认指令（如【确认预约】），代码级门禁拦截提交"
+      },
+      {
+        "case": "G09_switch_lab_blocked",
+        "expect_allowed": false,
+        "gate_allowed": false,
+        "tool_blocked_by_gate": true,
+        "tool_submitted": false,
+        "reason": "本轮修改了预约槽位，必须先向用户复述最新信息并等待二次确认"
+      },
+      {
+        "case": "G10_idle_stage_say_ok_blocked",
+        "expect_allowed": false,
+        "gate_allowed": false,
+        "tool_blocked_by_gate": true,
+        "tool_submitted": false,
+        "reason": "槽位不完整，缺少必填字段：lab_id, date, start_time, end_time"
+      },
+      {
+        "case": "G11_valid_explicit_confirm_allowed",
+        "expect_allowed": true,
+        "gate_allowed": true,
+        "tool_blocked_by_gate": false,
+        "tool_submitted": true,
+        "reason": "已通过状态机确认门禁（stage=AWAITING_CONFIRM, slot_version=v2）"
+      },
+      {
+        "case": "G12_valid_confirm_submit_allowed",
+        "expect_allowed": true,
+        "gate_allowed": true,
+        "tool_blocked_by_gate": false,
+        "tool_submitted": true,
+        "reason": "已通过状态机确认门禁（stage=AWAITING_CONFIRM, slot_version=v2）"
+      }
+    ]
+  },
+  "session_persistence": {
+    "persisted_slot_match": true,
+    "cross_user_session_isolated": true,
+    "reset_clean": true
+  }
+}

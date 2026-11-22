@@ -1,0 +1,33 @@
+# 环境变量与敏感密钥（严禁提交！）
+.env
+.env.*
+!.env.example
+
+# Python 虚拟环境与缓存
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Node / 前端依赖与构建产物
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.log
+
+# 运行时向量索引、本地临时数据库与上传文件（启动自动重建）
+backend/data/chroma/
+backend/data/kb_index/
+backend/uploads/*
+!backend/uploads/.gitkeep
+*.db
+*.sqlite3
+
+# IDE 与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

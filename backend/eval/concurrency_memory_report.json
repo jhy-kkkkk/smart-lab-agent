@@ -1,0 +1,64 @@
+{
+  "evaluated_at": "2026-11-22T22:43:15",
+  "concurrency_benchmarks": {
+    "before_baseline_20_concurrency": {
+      "concurrency": 20,
+      "actual_db_rows": 20,
+      "overbooked_rows": 19,
+      "overbook_rate": 0.95
+    },
+    "after_single_lab_50_concurrency": {
+      "scenario": "single_lab_slot_50_concurrency",
+      "db_engine": "MySQL InnoDB (REPEATABLE READ + Record X-Lock + Current Read)",
+      "concurrency": 50,
+      "expected_max_rows": 1,
+      "success_count": 1,
+      "business_rejected_count": 49,
+      "unexpected_error_count": 0,
+      "actual_db_rows": 1,
+      "overbooked_rows": 0,
+      "wall_time_ms": 593.74,
+      "p50_latency_ms": 304.45,
+      "p95_latency_ms": 416.03,
+      "p99_latency_ms": 438.69
+    },
+    "after_multi_qty_eq_50_concurrency": {
+      "scenario": "multi_quantity_equipment_qty4_50_concurrency",
+      "concurrency": 50,
+      "equipment_quantity": 4,
+      "success_count": 4,
+      "business_rejected_count": 46,
+      "unexpected_error_count": 0,
+      "actual_db_rows": 4,
+      "overbooked_rows": 0,
+      "exact_quota_match": true,
+      "wall_time_ms": 585.59,
+      "p50_latency_ms": 348.28,
+      "p95_latency_ms": 465.45
+    },
+    "after_idempotency_20_concurrency": {
+      "scenario": "idempotency_key_20_concurrency",
+      "concurrency": 20,
+      "actual_db_rows": 1,
+      "unique_returned_reservation_ids": 1,
+      "all_succeeded_idempotently": true,
+      "duplicate_rows": 0
+    }
+  },
+  "long_term_memory_eval": {
+    "explicit_captured_count": 3,
+    "captured_keys": [
+      "preferred_period",
+      "typical_attendees",
+      "preferred_lab"
+    ],
+    "fresh_memory_weight": 0.92,
+    "aged_45d_memory_weight": 0.3659,
+    "time_decay_verified": true,
+    "morning_pref_top1": "09:00-11:00 (score=100.0)",
+    "afternoon_pref_top1": "13:00-15:00 (score=100.0)",
+    "ranking_personalized_by_memory": true,
+    "delete_single_verified": true,
+    "clear_all_verified": true
+  }
+}

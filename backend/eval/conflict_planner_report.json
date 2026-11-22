@@ -1,0 +1,42 @@
+{
+  "evaluated_at": "2026-11-22T22:49:33",
+  "dataset_size": 30,
+  "conflict_cases": 27,
+  "solvable_conflict_cases": 26,
+  "ablation_comparison": {
+    "baseline_no_planner": {
+      "hard_constraint_accuracy": 0.3667,
+      "hard_constraint_correct_count": 11,
+      "conflict_resolution_rate": 0.0,
+      "guarantees_zero_hallucination": false
+    },
+    "ablation_single_dim_time_shift": {
+      "conflict_resolution_rate": 0.2308,
+      "resolved_count": 6,
+      "total_solvable": 26
+    },
+    "ours_bounded_react_planner": {
+      "hard_constraint_accuracy": 1.0,
+      "conflict_resolution_rate": 1.0,
+      "top3_full_coverage_rate": 0.8077,
+      "impossible_case_honest_empty_rate": 1.0,
+      "total_alternatives_generated": 72,
+      "executable_rate_independent_audit": 1.0,
+      "hallucination_rate": 0.0,
+      "avg_react_rounds": 1.52,
+      "max_react_rounds_observed": 2,
+      "round1_early_stop_rate": 0.4815,
+      "avg_plan_latency_ms": 116.63,
+      "p95_plan_latency_ms": 280.88
+    }
+  },
+  "end_to_end_slot_conflict_loop": {
+    "turn1_conflict_resolved": true,
+    "turn1_alternatives_count": 3,
+    "turn2_option1_switched_to_awaiting_confirm": true,
+    "turn3_confirmed_and_persisted": true,
+    "full_loop_passed": true
+  },
+  "failed_cases": [],
+  "unresolved_solvable_cases": []
+}

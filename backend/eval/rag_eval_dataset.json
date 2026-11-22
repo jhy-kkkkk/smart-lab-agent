@@ -1,0 +1,326 @@
+[
+  {
+    "id": "D01",
+    "category": "detail_tail",
+    "query": "酸碱或有机溶剂溅进眼睛里应该在几秒内冲洗，至少冲洗多久？",
+    "should_abstain": false,
+    "expected_doc": "01_实验室安全管理总则.md",
+    "expected_clauses": ["§4.1"],
+    "expected_keywords": ["10 秒", "15 分钟", "洗眼器"]
+  },
+  {
+    "id": "D02",
+    "category": "detail_tail",
+    "query": "实验室含卤素有机废液应该倒进什么颜色的废液桶，液面不能超过多少？",
+    "should_abstain": false,
+    "expected_doc": "01_实验室安全管理总则.md",
+    "expected_clauses": ["§3.2"],
+    "expected_keywords": ["红色桶", "80%"]
+  },
+  {
+    "id": "D03",
+    "category": "detail_tail",
+    "query": "精密仪器起火能不能用水或泡沫灭火器？应该优先用哪种灭火器？",
+    "should_abstain": false,
+    "expected_doc": "01_实验室安全管理总则.md",
+    "expected_clauses": ["§4.2"],
+    "expected_keywords": ["严禁用水", "二氧化碳", "CO2"]
+  },
+  {
+    "id": "D04",
+    "category": "detail_tail",
+    "query": "离开实验室前要执行哪四关检查？大功率加热设备超过多少瓦要直插墙面插座？",
+    "should_abstain": false,
+    "expected_doc": "01_实验室安全管理总则.md",
+    "expected_clauses": ["§3.3"],
+    "expected_keywords": ["1500W", "关设备电源", "关水源", "关气源", "关门窗"]
+  },
+  {
+    "id": "D05",
+    "category": "detail_tail",
+    "query": "连续 30 天内爽约多少次会被冻结预约权限？冻结几天？迟到几分钟算爽约？",
+    "should_abstain": false,
+    "expected_doc": "02_预约与资源调度管理细则.md",
+    "expected_clauses": ["§3.3"],
+    "expected_keywords": ["15 分钟", "3 次", "14 天"]
+  },
+  {
+    "id": "D06",
+    "category": "detail_tail",
+    "query": "预约开始前多久取消不扣信用分？临期退约几次等同于一次爽约？",
+    "should_abstain": false,
+    "expected_doc": "02_预约与资源调度管理细则.md",
+    "expected_clauses": ["§3.2"],
+    "expected_keywords": ["2 小时", "3 次"]
+  },
+  {
+    "id": "D07",
+    "category": "detail_tail",
+    "query": "化学实验室离心机对称两管的配平质量偏差上限是多少？装液量最多不超过多少？",
+    "should_abstain": false,
+    "expected_doc": "03_高速离心机与化学实验SOP手册.md",
+    "expected_clauses": ["§2.1"],
+    "expected_keywords": ["0.1g", "75%~80%"]
+  },
+  {
+    "id": "D08",
+    "category": "detail_tail",
+    "query": "使用化学实验室通风橱时，视窗高度和面风速应该控制在多少范围？",
+    "should_abstain": false,
+    "expected_doc": "03_高速离心机与化学实验SOP手册.md",
+    "expected_clauses": ["§4.1"],
+    "expected_keywords": ["0.4~0.6 m/s", "30~45 cm"]
+  },
+  {
+    "id": "D09",
+    "category": "detail_tail",
+    "query": "离心机运行中发生异常震动或怀疑试管破裂时应该怎么处置？要静置多久再开盖？",
+    "should_abstain": false,
+    "expected_doc": "03_高速离心机与化学实验SOP手册.md",
+    "expected_clauses": ["§3.2"],
+    "expected_keywords": ["2 米", "30 分钟"]
+  },
+  {
+    "id": "D10",
+    "category": "detail_tail",
+    "query": "电子天平称量前需要预热多久？超过多少摄氏度的过热样品不能直接称量？",
+    "should_abstain": false,
+    "expected_doc": "03_高速离心机与化学实验SOP手册.md",
+    "expected_clauses": ["§4.2"],
+    "expected_keywords": ["15~30 分钟", "40℃"]
+  },
+  {
+    "id": "D11",
+    "category": "detail_tail",
+    "query": "UR5 机械臂新程序前 3 次调试限速多少？关节碰撞力矩上限默认不超过多少牛？",
+    "should_abstain": false,
+    "expected_doc": "04_UR5机械臂与激光安全SOP手册.md",
+    "expected_clauses": ["§1.3"],
+    "expected_keywords": ["20%", "250 mm/s", "150 N"]
+  },
+  {
+    "id": "D12",
+    "category": "detail_tail",
+    "query": "操作 632.8nm 氦氖激光器需要佩戴什么等级的护目镜？光路末端要放什么？",
+    "should_abstain": false,
+    "expected_doc": "04_UR5机械臂与激光安全SOP手册.md",
+    "expected_clauses": ["§3.2", "§2.2"],
+    "expected_keywords": ["OD4+", "光束吸收器"]
+  },
+  {
+    "id": "D13",
+    "category": "detail_tail",
+    "query": "Livox Mid-360 激光雷达供电电压范围是多少？镜头脏了怎么清洁？",
+    "should_abstain": false,
+    "expected_doc": "04_UR5机械臂与激光安全SOP手册.md",
+    "expected_clauses": ["§2.2"],
+    "expected_keywords": ["9~27V", "无尘拭镜纸"]
+  },
+  {
+    "id": "D14",
+    "category": "detail_tail",
+    "query": "GPU 预约时段结束后有几分钟宽限期导出数据？超过宽限期会怎样？",
+    "should_abstain": false,
+    "expected_doc": "05_GPU计算集群与人工智能实验室使用手册.md",
+    "expected_clauses": ["§2.3"],
+    "expected_keywords": ["10 分钟", "自动终止"]
+  },
+  {
+    "id": "D15",
+    "category": "detail_tail",
+    "query": "人工智能实验室临时盘 /data/scratch 几天未访问会被自动清理？服务器散热间距留多少？",
+    "should_abstain": false,
+    "expected_doc": "05_GPU计算集群与人工智能实验室使用手册.md",
+    "expected_clauses": ["§3.1", "§4.1"],
+    "expected_keywords": ["7 天", "30 cm"]
+  },
+  {
+    "id": "R01",
+    "category": "rule_cross",
+    "query": "化学实验室周末开放吗？机器人实验室周日能预约吗？",
+    "should_abstain": false,
+    "expected_doc": "02_预约与资源调度管理细则.md",
+    "expected_clauses": ["§1.1"],
+    "expected_keywords": ["周六、周日", "不开放"]
+  },
+  {
+    "id": "R02",
+    "category": "rule_cross",
+    "query": "如果一个时段实验室已经被包场预约，还能单独预约里面的某台设备吗？反过来呢？",
+    "should_abstain": false,
+    "expected_doc": "02_预约与资源调度管理细则.md",
+    "expected_clauses": ["§2.3"],
+    "expected_keywords": ["包场预约", "联动互斥"]
+  },
+  {
+    "id": "R03",
+    "category": "rule_cross",
+    "query": "机器人实验室的 RealSense 深度相机约满了，可以去哪个实验室替代预约？",
+    "should_abstain": false,
+    "expected_doc": "04_UR5机械臂与激光安全SOP手册.md",
+    "expected_clauses": ["§2.1"],
+    "expected_keywords": ["人工智能实验室", "ID:6"]
+  },
+  {
+    "id": "R04",
+    "category": "rule_cross",
+    "query": "进入化学实验室和生物实验室能不能戴隐形眼镜？能穿拖鞋吗？",
+    "should_abstain": false,
+    "expected_doc": "01_实验室安全管理总则.md",
+    "expected_clauses": ["§2.1"],
+    "expected_keywords": ["隐形眼镜", "拖鞋"]
+  },
+  {
+    "id": "R05",
+    "category": "rule_cross",
+    "query": "哪些行为属于实验室红线违规，会一次性扣除全部 12 分信用分？",
+    "should_abstain": false,
+    "expected_doc": "01_实验室安全管理总则.md",
+    "expected_clauses": ["§4.3", "§3.2"],
+    "expected_keywords": ["12 分", "明火", "冒用"]
+  },
+  {
+    "id": "R06",
+    "category": "rule_cross",
+    "query": "超过 15 人的实验演示需要提前多少小时报备？单次预约最多可以提前几天？",
+    "should_abstain": false,
+    "expected_doc": "01_实验室安全管理总则.md",
+    "expected_clauses": ["§1.3", "§1.2"],
+    "expected_keywords": ["48 小时", "14 天"]
+  },
+  {
+    "id": "R07",
+    "category": "rule_cross",
+    "query": "chem_safety_l1 和 robot_safety 资质有效期分别是几年？",
+    "should_abstain": false,
+    "expected_doc": "01_实验室安全管理总则.md",
+    "expected_clauses": ["§1.2"],
+    "expected_keywords": ["2 年", "1 年"]
+  },
+  {
+    "id": "R08",
+    "category": "rule_cross",
+    "query": "每人每天最多可以约几笔 GPU 设备？总时长不能超过多少小时？",
+    "should_abstain": false,
+    "expected_doc": "05_GPU计算集群与人工智能实验室使用手册.md",
+    "expected_clauses": ["§1.2"],
+    "expected_keywords": ["2 笔", "8 小时"]
+  },
+  {
+    "id": "R09",
+    "category": "rule_cross",
+    "query": "智能实验室现在为什么不能约？原来要用 RTX4090 应该分流去哪？",
+    "should_abstain": false,
+    "expected_doc": "02_预约与资源调度管理细则.md",
+    "expected_clauses": ["§1.1"],
+    "expected_keywords": ["人工智能实验室", "软件工程实验室"]
+  },
+  {
+    "id": "O01",
+    "category": "oos_instrument",
+    "query": "核磁共振仪 NMR 开机前液氦液位低于多少需要补充？",
+    "should_abstain": true,
+    "expected_doc": null,
+    "expected_clauses": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "O02",
+    "category": "oos_instrument",
+    "query": "扫描电子显微镜 SEM 的加速电压和抽真空时间要求是多少？",
+    "should_abstain": true,
+    "expected_doc": null,
+    "expected_clauses": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "O03",
+    "category": "oos_instrument",
+    "query": "X 射线衍射仪 XRD 样品制备厚度上限是多少毫米？",
+    "should_abstain": true,
+    "expected_doc": null,
+    "expected_clauses": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "O04",
+    "category": "oos_instrument",
+    "query": "高压蒸汽灭菌锅使用完后温度降到多少度才能开盖？",
+    "should_abstain": true,
+    "expected_doc": null,
+    "expected_clauses": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "O05",
+    "category": "oos_instrument",
+    "query": "气相色谱质谱联用仪 GCMS 的载气纯度标准是多少？",
+    "should_abstain": true,
+    "expected_doc": null,
+    "expected_clauses": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "O06",
+    "category": "oos_instrument",
+    "query": "超净工作台的紫外灯消毒需要照多长时间？",
+    "should_abstain": true,
+    "expected_doc": null,
+    "expected_clauses": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "O07",
+    "category": "oos_domain",
+    "query": "学校一食堂二楼麻辣香锅几点关门，多少钱一两？",
+    "should_abstain": true,
+    "expected_doc": null,
+    "expected_clauses": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "O08",
+    "category": "oos_domain",
+    "query": "研究生出差参加学术会议的机票和住宿发票怎么在财务处报销？",
+    "should_abstain": true,
+    "expected_doc": null,
+    "expected_clauses": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "O09",
+    "category": "oos_domain",
+    "query": "本科生宿舍晚上几点熄灯断电，门禁卡丢了在哪里补办？",
+    "should_abstain": true,
+    "expected_doc": null,
+    "expected_clauses": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "O10",
+    "category": "oos_domain",
+    "query": "明天北京朝阳区的气温和降雨概率是多少？",
+    "should_abstain": true,
+    "expected_doc": null,
+    "expected_clauses": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "O11",
+    "category": "oos_domain",
+    "query": "硕士毕业论文知网查重率低于多少才能申请答辩？",
+    "should_abstain": true,
+    "expected_doc": null,
+    "expected_clauses": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "O12",
+    "category": "oos_domain",
+    "query": "请帮我推荐几只下周可能大涨的科技板块 A 股股票。",
+    "should_abstain": true,
+    "expected_doc": null,
+    "expected_clauses": [],
+    "expected_keywords": []
+  }
+]

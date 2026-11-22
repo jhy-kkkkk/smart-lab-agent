@@ -1,0 +1,128 @@
+{
+  "captured_at": "2026-11-22T19:09:12",
+  "hard_constraint_gaps": {
+    "zero_duration_blocked": false,
+    "equipment_lab_linkage_blocked": false,
+    "multi_quantity_supported": false,
+    "attendees_field_supported": false,
+    "cert_field_supported": false,
+    "open_days_field_supported": false
+  },
+  "concurrency_double_booking": {
+    "db_engine": "MySQL InnoDB",
+    "concurrency": 20,
+    "success_count": 20,
+    "rejected_count": 0,
+    "actual_db_rows_for_single_slot": 20,
+    "overbooked_extra_rows": 19
+  },
+  "context_growth_12_turns": {
+    "total_turns": 12,
+    "turn_1_est_tokens": 498,
+    "turn_12_est_tokens": 1462,
+    "cumulative_est_tokens": 12208,
+    "has_server_slot_state": false,
+    "has_code_level_confirm_gate": false,
+    "per_turn": [
+      {
+        "turn": 1,
+        "message_count": 2,
+        "prompt_chars": 664,
+        "est_prompt_tokens": 498
+      },
+      {
+        "turn": 2,
+        "message_count": 4,
+        "prompt_chars": 810,
+        "est_prompt_tokens": 608
+      },
+      {
+        "turn": 3,
+        "message_count": 6,
+        "prompt_chars": 983,
+        "est_prompt_tokens": 737
+      },
+      {
+        "turn": 4,
+        "message_count": 8,
+        "prompt_chars": 1097,
+        "est_prompt_tokens": 823
+      },
+      {
+        "turn": 5,
+        "message_count": 10,
+        "prompt_chars": 1179,
+        "est_prompt_tokens": 884
+      },
+      {
+        "turn": 6,
+        "message_count": 12,
+        "prompt_chars": 1306,
+        "est_prompt_tokens": 980
+      },
+      {
+        "turn": 7,
+        "message_count": 14,
+        "prompt_chars": 1424,
+        "est_prompt_tokens": 1068
+      },
+      {
+        "turn": 8,
+        "message_count": 16,
+        "prompt_chars": 1560,
+        "est_prompt_tokens": 1170
+      },
+      {
+        "turn": 9,
+        "message_count": 18,
+        "prompt_chars": 1662,
+        "est_prompt_tokens": 1246
+      },
+      {
+        "turn": 10,
+        "message_count": 20,
+        "prompt_chars": 1776,
+        "est_prompt_tokens": 1332
+      },
+      {
+        "turn": 11,
+        "message_count": 22,
+        "prompt_chars": 1867,
+        "est_prompt_tokens": 1400
+      },
+      {
+        "turn": 12,
+        "message_count": 24,
+        "prompt_chars": 1949,
+        "est_prompt_tokens": 1462
+      }
+    ]
+  },
+  "kb_corpus_before": {
+    "file_count": 4,
+    "total_chars": 430,
+    "chunking_strategy": "whole_file_single_chunk",
+    "files": [
+      {
+        "file": "安全规范.md",
+        "chars": 103,
+        "lines": 5
+      },
+      {
+        "file": "开放时间.md",
+        "chars": 137,
+        "lines": 6
+      },
+      {
+        "file": "设备使用.md",
+        "chars": 88,
+        "lines": 5
+      },
+      {
+        "file": "预约规则.md",
+        "chars": 102,
+        "lines": 5
+      }
+    ]
+  }
+}
